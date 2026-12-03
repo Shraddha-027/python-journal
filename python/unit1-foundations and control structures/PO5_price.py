@@ -1,0 +1,15 @@
+price1 = float(input("Enter price of 1st product : "))
+quantity1 = int(input("Enter quantity of 1st product : "))
+price2 = float(input("Enter price of 2nd product : "))
+quantity2 = int(input("Enter quantity of  2nd product : "))
+price3 = float(input("Enter price of 3rd product : "))
+quantity3 = int(input("Enter quantity of 3rd product : "))
+subtotal = (price1 * quantity1) + (price2 * quantity2) + (price3 * quantity3)
+discount = subtotal * 10 / 100
+amount = subtotal - discount
+gst = amount * 18 / 100
+final_amount = amount + gst
+print("Subtotal =", subtotal)
+print("Discount =", discount)
+print("GST =", gst)
+print("Final Payable Amount =", final_amount)

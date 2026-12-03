@@ -1,0 +1,11 @@
+basic = float(input("Enter basic salary: "))
+DA = basic * 10 / 100
+HRA = basic * 20 / 100
+gross_salary = basic + DA + HRA
+tax = gross_salary * 5 / 100
+net_salary = gross_salary - tax
+print("DA =", DA)
+print("HRA =", HRA)
+print("Gross Salary =", gross_salary)
+print("Tax Deduction =", tax)
+print("Net Salary =", net_salary)

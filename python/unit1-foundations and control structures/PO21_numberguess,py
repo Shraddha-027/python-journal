@@ -1,0 +1,10 @@
+correct_number = 50
+while True:
+    guess = int(input("Enter your guess: "))
+    if guess > correct_number:
+        print("Too high! Try again.")
+    elif guess < correct_number:
+        print("Too low! Try again.")
+    else:
+        print("Correct! You guessed the number.")
+        break
